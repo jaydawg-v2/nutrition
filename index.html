@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FiiT Nutrition — Product Information</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --surface: #141414;
+    --border: #222;
+    --text: #e8e8e8;
+    --text-dim: #888;
+    --highlight: #fff;
+    --pink: #E8123C;
+    --orange: #F59A00;
+    --red: #D92B2B;
+    --burnt: #E87A20;
+    --blue: #4A9FD9;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container { max-width: 480px; margin: 0 auto; padding: 0 20px 40px; }
+
+  .hero {
+    padding: 40px 0 28px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 28px;
+    text-align: center;
+  }
+
+  .brand {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--highlight);
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+  }
+
+  .hero .sub {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+  }
+
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .product-list { list-style: none; margin-bottom: 32px; }
+
+  .product-list li { border-bottom: 1px solid rgba(255,255,255,0.04); }
+  .product-list li:last-child { border-bottom: 1px solid var(--border); }
+
+  .product-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    text-decoration: none;
+    color: var(--text);
+    transition: background 0.15s;
+  }
+
+  .product-link:hover { background: rgba(255,255,255,0.02); }
+  .product-link:active { background: rgba(255,255,255,0.04); }
+
+  .color-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .product-info { flex: 1; min-width: 0; }
+
+  .product-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--highlight);
+    line-height: 1.2;
+  }
+
+  .product-sub {
+    font-size: 0.72rem;
+    color: var(--text-dim);
+    margin-top: 2px;
+  }
+
+  .product-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 3px 7px;
+    border-radius: 2px;
+    border: 1px solid;
+    flex-shrink: 0;
+  }
+
+  .arrow {
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  .footer {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.55rem;
+    color: var(--text-dim);
+    letter-spacing: 0.05em;
+    text-align: center;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    line-height: 1.6;
+  }
+
+  .footer .fbrand {
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero">
+    <div class="brand">FiiT by Fresh Boost</div>
+    <h1>Nutritional Information</h1>
+    <p class="sub">Tap a product to view full nutrition panel</p>
+  </div>
+
+  <div class="section-label">Protein Collagen Water</div>
+  <ul class="product-list">
+    <li>
+      <a href="raspberry.html" class="product-link">
+        <span class="color-dot" style="background:var(--pink)"></span>
+        <div class="product-info">
+          <div class="product-title">Raspberry</div>
+          <div class="product-sub">25.3g protein &middot; 112 cal</div>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="raspberry-creatine.html" class="product-link">
+        <span class="color-dot" style="background:var(--pink)"></span>
+        <div class="product-info">
+          <div class="product-title">Raspberry</div>
+          <div class="product-sub">25.3g protein &middot; 112 cal</div>
+        </div>
+        <span class="product-badge" style="color:var(--blue);border-color:var(--blue)">+ Creatine</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="raspberry-hydration.html" class="product-link">
+        <span class="color-dot" style="background:var(--pink)"></span>
+        <div class="product-info">
+          <div class="product-title">Raspberry</div>
+          <div class="product-sub">25.3g protein &middot; 112 cal</div>
+        </div>
+        <span class="product-badge" style="color:#00B894;border-color:#00B894">+ Hydration</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="mango.html" class="product-link">
+        <span class="color-dot" style="background:var(--orange)"></span>
+        <div class="product-info">
+          <div class="product-title">Mango Passionfruit</div>
+          <div class="product-sub">24.0g protein &middot; 112 cal</div>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="mango-creatine.html" class="product-link">
+        <span class="color-dot" style="background:var(--orange)"></span>
+        <div class="product-info">
+          <div class="product-title">Mango Passionfruit</div>
+          <div class="product-sub">24.0g protein &middot; 112 cal</div>
+        </div>
+        <span class="product-badge" style="color:var(--blue);border-color:var(--blue)">+ Creatine</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="mango-hydration.html" class="product-link">
+        <span class="color-dot" style="background:var(--orange)"></span>
+        <div class="product-info">
+          <div class="product-title">Mango Passionfruit</div>
+          <div class="product-sub">24.0g protein &middot; 112 cal</div>
+        </div>
+        <span class="product-badge" style="color:#00B894;border-color:#00B894">+ Hydration</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="section-label">Electrolyte Blend</div>
+  <ul class="product-list">
+    <li>
+      <a href="electrolytes.html" class="product-link">
+        <span class="color-dot" style="background:var(--red)"></span>
+        <div class="product-info">
+          <div class="product-title">Watermelon</div>
+          <div class="product-sub">101mg sodium &middot; 81mg potassium &middot; 15 cal</div>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="electrolytes-creatine.html" class="product-link">
+        <span class="color-dot" style="background:var(--red)"></span>
+        <div class="product-info">
+          <div class="product-title">Watermelon</div>
+          <div class="product-sub">101mg sodium &middot; 81mg potassium &middot; 15 cal</div>
+        </div>
+        <span class="product-badge" style="color:var(--blue);border-color:var(--blue)">+ Creatine</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="section-label">Pre Workout</div>
+  <ul class="product-list">
+    <li>
+      <a href="preworkout.html" class="product-link">
+        <span class="color-dot" style="background:var(--burnt)"></span>
+        <div class="product-info">
+          <div class="product-title">Tropical</div>
+          <div class="product-sub">150mg caffeine &middot; 4.1g protein &middot; 22 cal</div>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="preworkout-creatine.html" class="product-link">
+        <span class="color-dot" style="background:var(--burnt)"></span>
+        <div class="product-info">
+          <div class="product-title">Tropical</div>
+          <div class="product-sub">150mg caffeine &middot; 4.1g protein &middot; 22 cal</div>
+        </div>
+        <span class="product-badge" style="color:var(--blue);border-color:var(--blue)">+ Creatine</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a href="preworkout-hydration.html" class="product-link">
+        <span class="color-dot" style="background:var(--burnt)"></span>
+        <div class="product-info">
+          <div class="product-title">Tropical</div>
+          <div class="product-sub">150mg caffeine &middot; 4.1g protein &middot; 22 cal</div>
+        </div>
+        <span class="product-badge" style="color:#00B894;border-color:#00B894">+ Hydration</span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="section-label">Creatine</div>
+  <ul class="product-list">
+    <li>
+      <a href="creatine.html" class="product-link">
+        <span class="color-dot" style="background:var(--blue)"></span>
+        <div class="product-info">
+          <div class="product-title">Creatine Monohydrate</div>
+          <div class="product-sub">3.0g creatine &middot; Unflavoured &middot; 0 cal</div>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+  </ul>
+
+  <div class="footer">
+    <div class="fbrand">FiiT by Fresh Boost</div>
+    Formulated Supplementary Sports Food<br>
+    Australian Made &amp; Owned<br><br>
+    All specified values are based on theoretical calculations.
+  </div>
+
+</div>
+</body>
+</html>

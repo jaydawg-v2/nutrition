@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FiiT Nutrition — QR Code Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --paper: #ffffff;
+    --grey-100: #f4f4f4;
+    --grey-200: #e0e0e0;
+    --grey-500: #888;
+    --pink: #E8123C;
+    --orange: #F59A00;
+    --red: #D92B2B;
+    --burnt: #E87A20;
+    --blue: #4A9FD9;
+    --green: #00B894;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { font-size: 12px; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  @page { size: A4; margin: 8mm 10mm; }
+
+  @media print {
+    body { font-size: 11px; }
+    .page { box-shadow: none; margin: 0; padding: 0; max-width: none; }
+  }
+
+  .page { max-width: 210mm; margin: 0 auto; padding: 8mm 10mm; }
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+
+  .header-left h1 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .header-left .sub {
+    font-size: 0.65rem;
+    color: var(--grey-500);
+    margin-top: 1px;
+  }
+
+  .header-right {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.55rem;
+    color: var(--grey-500);
+    text-align: right;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.58rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--paper);
+    background: var(--ink);
+    padding: 3px 8px;
+    margin-bottom: 6px;
+  }
+
+  .qr-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .qr-card {
+    border: 1px solid var(--grey-200);
+    padding: 6px;
+    text-align: center;
+    break-inside: avoid;
+  }
+
+  .qr-card img {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 4px;
+  }
+
+  .qr-name {
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  .qr-boost {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .qr-sub {
+    font-size: 0.5rem;
+    color: var(--grey-500);
+    margin-top: 1px;
+  }
+
+  .color-bar {
+    height: 3px;
+    margin-bottom: 4px;
+  }
+
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--grey-200);
+    padding-top: 4px;
+    margin-top: 6px;
+  }
+
+  .footer-left {
+    font-size: 0.55rem;
+    color: var(--grey-500);
+  }
+
+  .footer-right {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.5rem;
+    color: var(--grey-500);
+    text-align: right;
+    letter-spacing: 0.05em;
+  }
+
+  .instructions {
+    background: var(--grey-100);
+    padding: 5px 8px;
+    font-size: 0.6rem;
+    color: var(--grey-500);
+    margin-bottom: 10px;
+    border-left: 3px solid var(--ink);
+    line-height: 1.4;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="header-left">
+      <h1>FiiT Nutrition — QR Codes</h1>
+      <div class="sub">Scan any code to view full nutritional information on your phone</div>
+    </div>
+    <div class="header-right">
+      Protein Vending<br>JL300
+    </div>
+  </div>
+
+  <div class="instructions">
+    Cut out individual QR codes and place near corresponding product selection on the machine. Each code links to a mobile-friendly nutrition page.
+  </div>
+
+  <div class="section-label">Protein Collagen Water</div>
+  <div class="qr-grid">
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--pink)"></div>
+      <img src="qr/raspberry-qr.png" alt="QR">
+      <div class="qr-name">Raspberry</div>
+      <div class="qr-sub">25.3g protein</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--pink)"></div>
+      <img src="qr/raspberry-creatine-qr.png" alt="QR">
+      <div class="qr-name">Raspberry</div>
+      <div class="qr-boost" style="color:var(--blue)">+ Creatine</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--pink)"></div>
+      <img src="qr/raspberry-hydration-qr.png" alt="QR">
+      <div class="qr-name">Raspberry</div>
+      <div class="qr-boost" style="color:var(--green)">+ Hydration</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--orange)"></div>
+      <img src="qr/mango-qr.png" alt="QR">
+      <div class="qr-name">Mango Passionfruit</div>
+      <div class="qr-sub">24.0g protein</div>
+    </div>
+  </div>
+
+  <div class="qr-grid">
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--orange)"></div>
+      <img src="qr/mango-creatine-qr.png" alt="QR">
+      <div class="qr-name">Mango Passionfruit</div>
+      <div class="qr-boost" style="color:var(--blue)">+ Creatine</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--orange)"></div>
+      <img src="qr/mango-hydration-qr.png" alt="QR">
+      <div class="qr-name">Mango Passionfruit</div>
+      <div class="qr-boost" style="color:var(--green)">+ Hydration</div>
+    </div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+  </div>
+
+  <div class="section-label">Electrolyte Blend</div>
+  <div class="qr-grid">
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--red)"></div>
+      <img src="qr/electrolytes-qr.png" alt="QR">
+      <div class="qr-name">Watermelon</div>
+      <div class="qr-sub">101mg sodium</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--red)"></div>
+      <img src="qr/electrolytes-creatine-qr.png" alt="QR">
+      <div class="qr-name">Watermelon</div>
+      <div class="qr-boost" style="color:var(--blue)">+ Creatine</div>
+    </div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+  </div>
+
+  <div class="section-label">Pre Workout</div>
+  <div class="qr-grid">
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--burnt)"></div>
+      <img src="qr/preworkout-qr.png" alt="QR">
+      <div class="qr-name">Tropical</div>
+      <div class="qr-sub">150mg caffeine</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--burnt)"></div>
+      <img src="qr/preworkout-creatine-qr.png" alt="QR">
+      <div class="qr-name">Tropical</div>
+      <div class="qr-boost" style="color:var(--blue)">+ Creatine</div>
+    </div>
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--burnt)"></div>
+      <img src="qr/preworkout-hydration-qr.png" alt="QR">
+      <div class="qr-name">Tropical</div>
+      <div class="qr-boost" style="color:var(--green)">+ Hydration</div>
+    </div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+  </div>
+
+  <div class="section-label">Creatine</div>
+  <div class="qr-grid">
+    <div class="qr-card">
+      <div class="color-bar" style="background:var(--blue)"></div>
+      <img src="qr/creatine-qr.png" alt="QR">
+      <div class="qr-name">Creatine Monohydrate</div>
+      <div class="qr-sub">Unflavoured &middot; 3.0g</div>
+    </div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+    <div class="qr-card" style="opacity:0.3;border:none"></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-left">FiiT by Fresh Boost &mdash; Formulated Supplementary Sports Food</div>
+    <div class="footer-right">freshboost.github.io/nutrition</div>
+  </div>
+
+</div>
+</body>
+</html>
